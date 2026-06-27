@@ -105,7 +105,6 @@ See [`results/stochastic_control/hazard_family_summary_aggregate.csv`](results/s
 
 The hazard maps are the clearest diagnostic case. Risk-agnostic BFS path-value solves raw goal-reaching but fails safe goal-reaching, because the shortest path may cross a trap. Risk-constrained candidates recover safe behavior by filtering unsafe entries.
 
-![Stochastic map-level success heatmap](figures/stochastic_map_level_success_heatmap.png)
 
 ### Natural-language teaching notes
 
