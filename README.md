@@ -8,7 +8,7 @@ The project began as a prototype for a **human-coached LLM dungeon protagonist**
 
 This is a portfolio technical project, not a claim of a new real-game benchmark.
 
-![Stochastic map-level safe-success heatmap](figures/stochastic_map_level_safe_success_heatmap.png)
+![Stochastic map-level safe-success heatmap](figures/readme.png)
 
 ## Key results
 
