@@ -2,7 +2,7 @@
 
 Controlled ablation study of action-level interface representations for grounded LLM agents in a symbolic game environment.
 
-This project asks a narrow diagnostic question: **what must a game-to-LLM interface compute before a local LLM can reliably choose valid, goal-directed, and safe actions?**
+This project asks a narrow diagnostic question: **what structured information must an environment expose before a local LLM can reliably choose valid, goal-directed, and safe actions??**
 
 The project began as a prototype for a **human-coached LLM dungeon protagonist**. The LLM controlled the player character, while a human was imagined as a coach giving advice such as "avoid traps," "get the key before the door," or "stop repeating the same failed move." Early experiments showed a recurring failure mode: the model could often describe the rules in natural language, but still selected illegal, unsafe, or locally unproductive actions. The project was therefore reframed from a teaching-only game prototype into a controlled study of **action grounding through interface computation**.
 
