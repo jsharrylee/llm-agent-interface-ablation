@@ -124,7 +124,6 @@ The teaching result should be interpreted as an interface-computation effect. Th
 .
 ├── README.md
 ├── requirements.txt
-├── .gitignore
 ├── src/
 │   └── interface_ablation.py
 ├── reports/
