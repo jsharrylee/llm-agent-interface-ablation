@@ -8,7 +8,7 @@ The project began as a prototype for a **human-coached LLM dungeon protagonist**
 
 This is a portfolio technical project, not a claim of a new real-game benchmark.
 
-![readme](figures/readme.png)
+![Project overview](figures/readme.png)
 
 ## Key results
 
