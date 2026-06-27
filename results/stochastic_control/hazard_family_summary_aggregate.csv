@@ -1,0 +1,10 @@
+family,condition,interface_condition,n,success_rate,safe_success_rate,invalid_action_rate,hazard_rate,reverse_loop_rate,parse_failure_rate
+hazard,validity_only,Validity only,27,0.0,0.0,0.0029,0.0,0.883,0.0
+hazard,risk_only,Risk only,27,0.0,0.0,0.003,0.0,0.8267,0.0
+hazard,local_progress_only,Local progress only,27,0.7778,0.0,0.0,0.2693,0.1455,0.0
+hazard,precondition_only,Precondition only,27,0.2592,0.0741,0.0,0.0632,0.6973,0.0
+hazard,path_progress_only,BFS path-value,27,1.0,0.0,0.0,0.2027,0.1109,0.0
+hazard,path_plus_risk,BFS path-value + risk,27,0.8519,0.4444,0.0,0.0734,0.1632,0.0
+hazard,path_risk_precondition,BFS path-value + risk + precondition,27,0.8148,0.2222,0.0,0.1047,0.225,0.0
+hazard,risk_constrained,Risk-constrained candidates,27,0.9259,0.9259,0.0,0.0,0.139,0.0
+hazard,oracle_candidate,Oracle candidate,27,1.0,1.0,0.0,0.0,0.0,0.0

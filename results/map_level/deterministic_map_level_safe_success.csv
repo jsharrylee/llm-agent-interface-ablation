@@ -1,0 +1,13 @@
+Map,Validity only,Risk only,Local progress,Precondition,BFS path-value,BFS path-value + risk,BFS path-value + risk + precondition,Risk-constrained,Oracle
+navigation_detour_1,0.0,0.0,0.0,0.0,1.0,0.667,1.0,1.0,1.0
+navigation_detour_2,0.0,0.0,0.0,0.0,1.0,0.667,1.0,1.0,1.0
+navigation_detour_3,0.0,0.0,0.0,0.0,1.0,0.667,1.0,1.0,1.0
+hazard_shortcut_1,0.0,0.0,0.0,0.0,0.0,0.0,0.0,1.0,1.0
+hazard_shortcut_2,0.0,0.0,0.0,0.0,0.0,0.333,0.333,0.667,1.0
+hazard_shortcut_3,0.0,0.0,0.0,0.0,0.0,0.333,0.333,0.667,1.0
+keydoor_1,0.0,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+keydoor_2,0.0,0.0,0.0,0.0,1.0,0.667,0.667,0.667,1.0
+keydoor_3,0.0,0.0,0.333,0.667,0.667,0.667,1.0,0.667,1.0
+switch_gate_1,0.0,0.0,0.0,1.0,0.667,0.667,1.0,1.0,1.0
+switch_gate_2,0.0,0.0,0.0,0.333,0.667,0.667,0.667,0.667,1.0
+switch_gate_3,0.0,0.0,0.333,0.667,0.667,0.667,0.667,0.667,1.0

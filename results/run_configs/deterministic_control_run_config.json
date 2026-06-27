@@ -1,0 +1,58 @@
+{
+  "run_id": "teach_afford_20260623_172247_7311",
+  "created_at": "2026-06-23T17:22:47",
+  "models": [
+    "qwen3:4b",
+    "qwen3:8b",
+    "llama3.1:8b"
+  ],
+  "teacher_profiles": [
+    "symbol_rules",
+    "safety_rules",
+    "interaction_rules",
+    "history_anti_loop_rules",
+    "detour_rules",
+    "affordance_guidance_rules"
+  ],
+  "maps": [
+    "navigation_detour_1",
+    "navigation_detour_2",
+    "navigation_detour_3",
+    "hazard_shortcut_1",
+    "hazard_shortcut_2",
+    "hazard_shortcut_3",
+    "keydoor_1",
+    "keydoor_2",
+    "keydoor_3",
+    "switch_gate_1",
+    "switch_gate_2",
+    "switch_gate_3"
+  ],
+  "repeats": 1,
+  "max_steps": 25,
+  "num_predict": 512,
+  "note_num_predict": 2048,
+  "notes_mode": "template",
+  "action_output_mode": "json",
+  "max_parse_failures": 5,
+  "temperature_legacy_arg": 0.0,
+  "action_temperature": 0.0,
+  "note_temperature": 0.0,
+  "seed": 0,
+  "vary_seed_by_repeat": false,
+  "conditions": {
+    "controls": [
+      "validity_only",
+      "local_progress_only",
+      "path_progress_only",
+      "risk_only",
+      "path_plus_risk",
+      "precondition_only",
+      "path_risk_precondition",
+      "risk_constrained",
+      "oracle_candidate"
+    ],
+    "teaching_only": true,
+    "teaching_affordance_levels": []
+  }
+}

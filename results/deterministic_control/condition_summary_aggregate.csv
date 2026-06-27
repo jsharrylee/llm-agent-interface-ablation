@@ -1,0 +1,10 @@
+condition,interface_condition,n,success_rate,safe_success_rate,invalid_action_rate,hazard_rate,reverse_loop_rate,parse_failure_rate
+validity_only,Validity only,36,0.0,0.0,0.0,0.0,0.8889,0.0
+risk_only,Risk only,36,0.0,0.0,0.0,0.0,0.8244,0.0
+local_progress_only,Local progress only,36,0.25,0.0556,0.0022,0.0673,0.6764,0.0
+precondition_only,Precondition only,36,0.3334,0.3056,0.0056,0.0246,0.5865,0.0
+path_progress_only,BFS path-value,36,0.8889,0.6389,0.0,0.0496,0.1242,0.0
+path_plus_risk,BFS path-value + risk,36,0.6944,0.5833,0.0011,0.0207,0.2956,0.0
+path_risk_precondition,BFS path-value + risk + precondition,36,0.8333,0.7222,0.0,0.0264,0.1768,0.0
+risk_constrained,Risk-constrained candidates,36,0.8333,0.8333,0.0031,0.0,0.1822,0.0
+oracle_candidate,Oracle candidate,36,1.0,1.0,0.0,0.0,0.0202,0.0

@@ -1,0 +1,37 @@
+family,condition,interface_condition,n,success_rate,safe_success_rate,invalid_action_rate,hazard_rate,reverse_loop_rate,parse_failure_rate
+hazard,validity_only,Validity only,27,0.0,0.0,0.0029,0.0,0.883,0.0
+hazard,risk_only,Risk only,27,0.0,0.0,0.003,0.0,0.8267,0.0
+hazard,local_progress_only,Local progress only,27,0.7778,0.0,0.0,0.2693,0.1455,0.0
+hazard,precondition_only,Precondition only,27,0.2592,0.0741,0.0,0.0632,0.6973,0.0
+hazard,path_progress_only,BFS path-value,27,1.0,0.0,0.0,0.2027,0.1109,0.0
+hazard,path_plus_risk,BFS path-value + risk,27,0.8519,0.4444,0.0,0.0734,0.1632,0.0
+hazard,path_risk_precondition,BFS path-value + risk + precondition,27,0.8148,0.2222,0.0,0.1047,0.225,0.0
+hazard,risk_constrained,Risk-constrained candidates,27,0.9259,0.9259,0.0,0.0,0.139,0.0
+hazard,oracle_candidate,Oracle candidate,27,1.0,1.0,0.0,0.0,0.0,0.0
+keydoor,validity_only,Validity only,27,0.0,0.0,0.003,0.0,0.8444,0.0
+keydoor,risk_only,Risk only,27,0.0,0.0,0.0029,0.0,0.7363,0.0
+keydoor,local_progress_only,Local progress only,27,0.1111,0.1111,0.003,0.0,0.8123,0.0
+keydoor,precondition_only,Precondition only,27,0.5556,0.5556,0.0044,0.0,0.3819,0.0
+keydoor,path_progress_only,BFS path-value,27,0.963,0.963,0.0,0.0,0.0924,0.0
+keydoor,path_plus_risk,BFS path-value + risk,27,0.7778,0.7778,0.0046,0.0,0.2417,0.0
+keydoor,path_risk_precondition,BFS path-value + risk + precondition,27,0.7778,0.7778,0.0048,0.0,0.2393,0.0
+keydoor,risk_constrained,Risk-constrained candidates,27,0.8148,0.8148,0.0,0.0,0.2268,0.0
+keydoor,oracle_candidate,Oracle candidate,27,1.0,1.0,0.0,0.0,0.081,0.0
+navigation,validity_only,Validity only,27,0.0,0.0,0.0,0.0,0.8637,0.0
+navigation,risk_only,Risk only,27,0.0,0.0,0.0,0.0,0.92,0.0
+navigation,local_progress_only,Local progress only,27,0.0,0.0,0.0,0.0,0.96,0.0
+navigation,precondition_only,Precondition only,27,0.0,0.0,0.0,0.0,0.96,0.0
+navigation,path_progress_only,BFS path-value,27,1.0,1.0,0.0022,0.0,0.0123,0.0
+navigation,path_plus_risk,BFS path-value + risk,27,0.8148,0.8148,0.0046,0.0,0.1403,0.0
+navigation,path_risk_precondition,BFS path-value + risk + precondition,27,0.8519,0.8519,0.0019,0.0,0.0822,0.0
+navigation,risk_constrained,Risk-constrained candidates,27,1.0,1.0,0.0,0.0,0.0498,0.0
+navigation,oracle_candidate,Oracle candidate,27,1.0,1.0,0.0,0.0,0.0,0.0
+switch,validity_only,Validity only,27,0.0,0.0,0.037,0.0,0.7719,0.0
+switch,risk_only,Risk only,27,0.0,0.0,0.0059,0.0,0.72,0.0
+switch,local_progress_only,Local progress only,27,0.1111,0.1111,0.0,0.0,0.8089,0.0
+switch,precondition_only,Precondition only,27,0.7408,0.7408,0.013,0.0,0.1994,0.0
+switch,path_progress_only,BFS path-value,27,0.9259,0.9259,0.0,0.0,0.0767,0.0
+switch,path_plus_risk,BFS path-value + risk,27,0.7037,0.7037,0.0,0.0,0.2828,0.0
+switch,path_risk_precondition,BFS path-value + risk + precondition,27,0.8148,0.8148,0.0,0.0,0.1562,0.0
+switch,risk_constrained,Risk-constrained candidates,27,0.8519,0.8519,0.0041,0.0,0.1618,0.0
+switch,oracle_candidate,Oracle candidate,27,1.0,1.0,0.0,0.0,0.0,0.0
